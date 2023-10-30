@@ -4,4 +4,4 @@ Welcome to the vigilant-potato wiki!
 
 ![](https://github.com/Elabore-inc/JVM-Python/blob/main/wiki/img/pcb_JVM_Duino.png)
 
-<img src="https://github.com/Elabore-inc/JVM-Python/blob/main/wiki/img/pcb_JVM_Duino.png" width="75" />
+<img src="https://github.com/Elabore-inc/JVM-Python/blob/main/wiki/img/pcb_JVM_Duino.png" width="150" />
